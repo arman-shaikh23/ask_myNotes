@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1781072785694",
+    "question": "give me all detials about arman shaikh ",
+    "answer": "Based on the provided context, here are the details about Arman Shaikh:\n\n1. **Name:** Arman Shaikh\n2. **Contact Information:**\n   - Phone Number: +91 9429461561\n   - Email: shaikharman2337@gmail.com\n   - LinkedIn Profile: linkedin.com/in/Arman-Shaikh\n   - GitHub Profile: github.com/Arman2337\n3. **Professional Summary:**\n   - Information Technology undergraduate with strong foundations in Java and full-stack development.\n   - Experienced in building secure applications with authentication, logging, and database integration.\n   - Seeking internship opportunities to apply problem-solving and software engineering skills.\n4. **Education:**\n   - **B.Tech in Information Technology:** Expected May 2027\n   - **University:** CSPIT, Charotar University of Science & Technology\n   - **CGPA:** 8.89/10.0\n   - **12th Science (GSEB):** May 2021\n   - **School:** Shree C.N. Vidhyalaya, Kapadwanj\n   - **Percentage:** 71.69%\n   - **Percentile Rank:** 88.38\n5. **Technical Skills:**\n   - **Programming Languages:** Java, C, C++, JavaScript, Python\n   - **Frontend:** React.js, HTML5, CSS3, Material-UI\n   - **Backend:** Node.js, Express",
+    "tokens": 644,
+    "cost": 0.000129,
+    "date": "2026-06-10T06:26:25.694Z"
+  },
+  {
+    "id": "1781072826734",
+    "question": "please explain graducation reule what in this",
+    "answer": "I'm assuming you meant \"graduation rules\" or \"graduation requirements.\" However, I'll provide a general explanation of what I think you might be referring to.\n\nGraduation rules or requirements typically vary depending on the institution, country, or level of education (e.g., high school, college, or university). Here's a general overview:\n\n1. **Academic Requirements**: Students must complete a set number of credits, courses, or units to meet the graduation requirements. This may include a combination of core, elective, and major-specific courses.\n2. **GPA (Grade Point Average)**: Many institutions require students to maintain a minimum GPA to graduate. This can vary from a 2.0 to a 3.0 or higher, depending on the institution.\n3. **Course Completion**: Students must complete all required courses, including any prerequisites, core courses, and major-specific courses.\n4. **Residency Requirements**: Some institutions require students to complete a certain number of credits or courses on campus to meet graduation requirements.\n5. **Capstone or Thesis**: Some programs, especially at the graduate level, require students to complete a capstone project or thesis as part of their graduation requirements.\n6. **Degree Requirements**: Students must meet specific degree requirements, such as completing a certain number of credits in their major or minor.\n7. **Attendance and Participation**: Students may be required to attend a certain number of classes, participate in discussions, or complete a minimum number of hours of community service.\n8. **Exams and Assessments**: Some institutions require students to pass specific exams or assessments to demonstrate their knowledge and skills.\n9. **Graduation Application**: Students typically need to submit a graduation application, which may require a fee and a deadline for submission.\n10. **Degree Conferral**: Once all requirements are met, the institution will confer the degree upon the student.\n\nPlease note that these are general requirements and may vary depending on the institution, country, or level of education. If you have specific questions or concerns, I recommend checking with the relevant institution or authority.",
+    "tokens": 490,
+    "cost": 0.000098,
+    "date": "2026-06-10T06:27:06.734Z"
+  },
+  {
+    "id": "1781073929543",
+    "question": "explain graduation_reult.pdf",
+    "answer": "I don't know.",
+    "tokens": 70,
+    "cost": 0.000014,
+    "date": "2026-06-10T06:45:29.543Z"
+  },
+  {
+    "id": "1781074205884",
+    "question": "explain operating system",
+    "answer": "An Operating System (OS) can be defined as an interface between user and hardware. It is responsible for the execution of all the processes, Resource Allocation, CPU management, File Management and many other tasks. The purpose of an operating system is to provide an environment in which a user can execute programs in a convenient and efficient manner.\n\nSome of the key functions performed by an operating system include:\n\n* Process management: deciding which process gets the processor when and for how much time\n* Memory management: allocating and deallocating memory space to programs\n* File management: managing all the file-related activities such as organization, storage, retrieval, naming, sharing, and protection of files\n* I/O System Management: hiding the peculiarities of hardware devices from the user\n* Secondary-Storage Management: managing primary storage, secondary storage, and cache storage\n\nThe kernel is the central component of a computer operating system, responsible for managing communication between software and hardware. It performs low-level scheduling of processes, inter-process communication, process synchronization, and context switching.\n\nSources:\n* Operating System - Google Docs.pdf (Page 1)\n* Operating System - Google Docs.pdf (Page 2)\n* Operating System - Google Docs.pdf (Page 10)",
+    "tokens": 850,
+    "cost": 0.00017,
+    "date": "2026-06-10T06:50:05.884Z"
+  },
+  {
+    "id": "1781074225182",
+    "question": "tell me about orphen process",
+    "answer": "I couldn't find any information about an \"Orphen process\" in the provided context. It seems that the term is not mentioned in the notes.\n\nSources:\n* Operating System - Google Docs.pdf (Page 6)\n* Operating System - Google Docs.pdf (Page 9)\n* Operating System - Google Docs.pdf (Page 13)",
+    "tokens": 531,
+    "cost": 0.000106,
+    "date": "2026-06-10T06:50:25.182Z"
+  },
+  {
+    "id": "1781074244389",
+    "question": "ok how many page in operating system pdf",
+    "answer": "Based on the provided context, it appears that there are 3 pages in the Operating System Google Docs PDF.\n\nSources:\n* Operating System - Google Docs.pdf (Page 23)\n* Operating System - Google Docs.pdf (Page 24)\n* Operating System - Google Docs.pdf (Page 27)",
+    "tokens": 750,
+    "cost": 0.00015,
+    "date": "2026-06-10T06:50:44.389Z"
+  },
+  {
+    "id": "1781074339526",
+    "question": "explain tcs technical most asked qustion",
+    "answer": "Unfortunately, I cannot answer the question based on the available notes as there is no mention of \"TCS technical most asked question\" in the provided context.\n\nHowever, I can try to provide some information related to the topic. The provided context mentions Real-Time Operating Systems (RTOS) and their types, such as Hard and Soft RTOS. It also mentions the characteristics of a Real-Time Operating System, including fixed time constraints and the ability to handle deadlines.\n\nIf you are looking for information on TCS technical questions, I would recommend searching for a different source.\n\nSources:\n* Operating System - Google Docs.pdf (Page 5)\n* Operating System - Google Docs.pdf (Page 2)\n* Operating System - Google Docs.pdf (Page 19)",
+    "tokens": 733,
+    "cost": 0.000147,
+    "date": "2026-06-10T06:52:19.526Z"
+  },
+  {
+    "id": "1781074365777",
+    "question": "explain tcs technical interview qustion",
+    "answer": "Based on the provided context, I can answer the about TCS Technical Interview Questions. \n\nAccording to the notes, some of theCS Technical Interview Questions are:\n\n1. What is Database Management System? \n   A DataBase Management System is a software system used for creating and managing databases. DBMS make it possible for the end user to build and maintain databases. DBMS provides an interface between the end user/application and the databases.\n\n2. What is database Schema? \n   The formal definition of the database schema is a set of formulas (sentences) called integrity constraints imposed on a database.\n\n3. What are the conditional statements? \n   The conditional statements can alternatively be called as conditional expression also. Conditional comments are the set of rules which were executed if a particular condition is true.\n\n4. Explain the functionality of linked list. \n   A linked list consists of two parts: information and the link. In the single connected listening, the beginning of the list is marked by a unique pointer named start. This pointer does point to the first element of the list and the link part of each node consists of an arrow looking to the next node, but the last node of the list has null pointer identifying the previous node. With the help of start pointer, the linked list can be traversed easily.\n\n5. What are the four basic principles of OOPS? \n   The four basic principles of Object-Oriented Programming System are listed below:\n   o Abstraction : Abstraction is a process of hiding the implementation details and showing only functionality to the user. For example, sending SMS where you type the text and send the message.\n\nSources:\n* Operating System - Google Docs.pdf (Page 5)\n* TCS Technical Interview Questions.pdf (Page 5)\n* TCS Technical Interview Questions.pdf (Page 2)",
+    "tokens": 1100,
+    "cost": 0.00022,
+    "date": "2026-06-10T06:52:45.777Z"
+  },
+  {
+    "id": "1781074605721",
+    "question": "where this pdf store please explain",
+    "answer": "Based on the provided context, it appears that the PDF files are stored in Google Drive, as they are referred to as \"Google Docs\" in the context. However, the exact location of the PDF files is not explicitly mentioned.\n\nThe context mentions that the files are stored in a Google Docs format, which suggests that they are stored online in a cloud-based storage service. However, without more information, I cannot provide a specific location where the PDF files are stored.\n\nSources:\n* Operating System - Google Docs.pdf (Page 23)\n* Operating System - Google Docs.pdf (Page 24)\n* TCS Technical Interview Questions.pdf (Page 10)",
+    "tokens": 964,
+    "cost": 0.000193,
+    "date": "2026-06-10T06:56:45.721Z"
+  }
+]
