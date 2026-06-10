@@ -28,7 +28,4 @@ Instead of keyword extraction, we now use **Vector Retrieval**:
 3. ChromaDB performs a similarity search (using cosine distance) and returns the top 3 most semantically similar chunks.
 4. These chunks, along with their metadata (filename, page number), are injected into the Context section of the Prompt shown above.
 
-## Prompt Engineering Notes
-- **Strict Adherence**: The phrase "Use ONLY the following provided context" is critical to prevent hallucinations.
-- **Fail Gracefully**: Specifically instructed the model on what to do if the context doesn't contain the answer, avoiding fabricated responses.
-- **Automated Citations**: By strictly enforcing the format `Sources: * [filename] (Page [page number])` at the end of the prompt, we ensure the LLM maps its response transparently to the original uploaded documents, boosting user trust.
+
